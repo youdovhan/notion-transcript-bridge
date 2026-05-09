@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.pid
+.env
+.env.local
+__pycache__/
+*.pyc
+node_modules/
